@@ -36,12 +36,23 @@ your journey ahead.
 The fate of Tantra is in your hands. Get into the game now!
 
 ## Content
+### Begginer guide
 * [About game](https://github.com/khanakat/TantraOnline/wiki/About-game)
 * [The Story](https://github.com/khanakat/TantraOnline/wiki/The-Story)
+* Environment Requeriments
+* [Glosary](https://github.com/khanakat/TantraOnline/wiki/Glosary)
+### Intermediate guide
 * [Classes](https://github.com/khanakat/TantraOnline/wiki/Classes)
 * [Items](https://github.com/khanakat/TantraOnline/wiki/Items)
 * [Monsters](https://github.com/khanakat/TantraOnline/wiki/Monsters)
 * [Areas](https://github.com/khanakat/TantraOnline/wiki/Areas)
 * [Quests](https://github.com/khanakat/TantraOnline/wiki/Quests)
 * [NPCs](https://github.com/khanakat/TantraOnline/wiki/NPCs)
-* [Glosary](https://github.com/khanakat/TantraOnline/wiki/Glosary)
+### Advanced guide
+* Party System
+* Chat System
+* Guild System
+* PVP System
+* Trimurti Skills
+* Upgrade items
+* Crafting items
