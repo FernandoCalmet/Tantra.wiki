@@ -1,6 +1,7 @@
 # TANTRA GUIDE
   
 ## Content
+* [About game](https://github.com/khanakat/TantraOnline/wiki/About-game)
 * [Classes](https://github.com/khanakat/TantraOnline/wiki/Classes)
 * [Items](https://github.com/khanakat/TantraOnline/wiki/Items)
 * [Monsters](https://github.com/khanakat/TantraOnline/wiki/Monsters)
@@ -9,31 +10,39 @@
 * [NPCs](https://github.com/khanakat/TantraOnline/wiki/NPCs)
 * [Glosary](https://github.com/khanakat/TantraOnline/wiki/Glosary)
 
-## About game
-Among the numerous online RPGs in which Western fantasy was mainstream, TANTRA; is a neo-oriental online
-RPG; with an oriental fantasy world with Hindu myth as a motif.  
-Players will become warriors of the eight tribes who are the descendants of the gods, fighting against the evil
-existence Mara that threatens people and challenging the mysteries of the world.  
+## Intro the realms of Tantra
+The journey begins here and the way is fraught with dangers and tribulations. Infinite
+thrills and edge-of-your seat adventures await the gritty gamer who dare venture into the
+realms of Tantra. Get ready for the gaming experience of a lifetime!
   
-Basic playing fee is free for TANTRA. Just download the program and get the account ID, you can play. We also have
-many premium items to enjoy 100 times TANTRA. Up to the basic ability of the character, items that can be played
-convenient, as well as items that change the appearance of the character by rolling an exotic hairstyle or a turban, a
-variety of items are assembled! It is also possible to launch fireworks in front of fellows and produce a festive
-mood! Let's enjoy TANTRA even more by using premium items tailored to the play style!
+Tantra is not your usual, run-of-the-mill Online Role Playing Game. With its crisp, cutting-
+edge 3D graphics, engrossing storyline and mind-blowing gameplay, Tantra is an
+enthralling cyber-gaming foray that will surely excite and captivate both hardcore gamers
+and newbies alike. Let your imagination ran wild as you set forth to vanquish evil and
+save mankind from impending doom.
   
-In the world of TANTRA you can choose characters from eight tribes. You can combine face, hairstyle, etc. from
-several kinds, let's create your favorite character and adventure TANTRA world as your alter ego. The character can
-be more individualized with skill which can obtain various abilities by tribe. Let's find a way to enjoy TANTRA unique to you.
+Eight noble and powerful heroes are at your disposal; each one possessing colossal skills
+and attributes. Customize their names and appearances for that added personal touch.
+Equip them with armors, accessories and weapons as you annihilate the monsters and
+bosses with ease. More than just eye-candy, the eight tribes of Tantra are swashbuckling
+warriors and defenders on a daring mission.
   
-"The main god faith" which is the unique characteristic of TANTRA. Once you reach a certain level you can choose
-one from the three main gods of "Brahma", "Vishnu", "Shiva" and believe. We must fight against the group who
-cooperates with the player who believes in the same main god and believes in other goddess. In TANTRA this is
-called the Main God Battle. Do you believe in God or believe in yourself. Only those who have won the large-scale
-three-pronged interpersonal warfare can go to the fortress fortress "Chatlanga" floating in the sky. Moreover, the
-class is given according to the main god contribution value, and the &quot;caste system&quot; which can use the main spirit skill is also unique system of TANTRA.
+Embark on perilous quests and be amply rewarded with a plethora of items and weapons.
+Trade, repair, buy items or weapons with the NPCs (non-player characters) and fellow
+gamers in any of the various towns. You can even form guilds or parties and fight as one
+massive force of destruction. All of these commands and options are easily accessible thru
+the use of helpful in-game shortcut keys.
   
-In addition, players can form one big group. Up to 50 people can be registered in this group called "Ashram". The person forming the ashram is called "Maharaja" and can have the authority of solicitation, expulsion, etc. to the ashram. Also, members can use ashram dedicated chat, and you can check the login status of registered members. There are also unique ways to enjoy Ashram, such as "forming the ashram of the same aspirations and fighting with other Ashram" "Fortress of Durga".
+You can also engage in guild wars – a battle to the death for tribal supremacy. The
+Ashram guild master gets the added incentive of choosing the guild name and logo. If
+guild wars aren’t your fancy, you may opt for the God’s Warfare Area, a slam-bang
+spectacle where you get to defend your chosen deity (Brahma, Shiva and Vishnu). Finally,
+you can choose to go for the more conventional one on one battle royale with the PVP or
+Player vs. Player mode.
   
-Do not be satisfied there if you get weapons and armor with TANTRA. Let's refine your weapons and armor and
-strengthen them. "Refining" can give special effects such as increasing attack power and increasing defense
-power. Customize your favorite weapons and armor to get your own stronger weapons!
+These are just a sampling of Tantra’s treasure trove. The possibilities are definitely
+limitless once you’ve explored and experience its multi-faceted realms. Thrills and
+mysteries lurk at every twist and turn. Let this game guide serve as a handy roadmap to
+your journey ahead.
+  
+The fate of Tantra is in your hands. Get into the game now!
