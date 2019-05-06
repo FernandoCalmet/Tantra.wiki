@@ -1,4 +1,4 @@
-# TANTRA ONLINE
+# TANTRA GUIDE
   
 ## Content
 * [Classes](https://github.com/khanakat/TantraOnline/wiki/Classes)
