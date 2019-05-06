@@ -7,6 +7,7 @@
 * [Areas](https://github.com/khanakat/TantraOnline/wiki/Areas)
 * [Quests](https://github.com/khanakat/TantraOnline/wiki/Quests)
 * [NPCs](https://github.com/khanakat/TantraOnline/wiki/NPCs)
+* [Glosary](https://github.com/khanakat/TantraOnline/wiki/Glosary)
 
 ## About game
 Among the numerous online RPGs in which Western fantasy was mainstream, TANTRA; is a neo-oriental online
