@@ -1,16 +1,3 @@
-# TANTRA GUIDE
-  
-## Content
-* [About game](https://github.com/khanakat/TantraOnline/wiki/About-game)
-* [The Story](https://github.com/khanakat/TantraOnline/wiki/The-Story)
-* [Classes](https://github.com/khanakat/TantraOnline/wiki/Classes)
-* [Items](https://github.com/khanakat/TantraOnline/wiki/Items)
-* [Monsters](https://github.com/khanakat/TantraOnline/wiki/Monsters)
-* [Areas](https://github.com/khanakat/TantraOnline/wiki/Areas)
-* [Quests](https://github.com/khanakat/TantraOnline/wiki/Quests)
-* [NPCs](https://github.com/khanakat/TantraOnline/wiki/NPCs)
-* [Glosary](https://github.com/khanakat/TantraOnline/wiki/Glosary)
-
 ## Intro the realms of Tantra
 The journey begins here and the way is fraught with dangers and tribulations. Infinite
 thrills and edge-of-your seat adventures await the gritty gamer who dare venture into the
@@ -47,3 +34,14 @@ mysteries lurk at every twist and turn. Let this game guide serve as a handy roa
 your journey ahead.
   
 The fate of Tantra is in your hands. Get into the game now!
+
+## Content
+* [About game](https://github.com/khanakat/TantraOnline/wiki/About-game)
+* [The Story](https://github.com/khanakat/TantraOnline/wiki/The-Story)
+* [Classes](https://github.com/khanakat/TantraOnline/wiki/Classes)
+* [Items](https://github.com/khanakat/TantraOnline/wiki/Items)
+* [Monsters](https://github.com/khanakat/TantraOnline/wiki/Monsters)
+* [Areas](https://github.com/khanakat/TantraOnline/wiki/Areas)
+* [Quests](https://github.com/khanakat/TantraOnline/wiki/Quests)
+* [NPCs](https://github.com/khanakat/TantraOnline/wiki/NPCs)
+* [Glosary](https://github.com/khanakat/TantraOnline/wiki/Glosary)
