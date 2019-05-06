@@ -2,6 +2,7 @@
   
 ## Content
 * [About game](https://github.com/khanakat/TantraOnline/wiki/About-game)
+* [The Story](https://github.com/khanakat/TantraOnline/wiki/The-Story)
 * [Classes](https://github.com/khanakat/TantraOnline/wiki/Classes)
 * [Items](https://github.com/khanakat/TantraOnline/wiki/Items)
 * [Monsters](https://github.com/khanakat/TantraOnline/wiki/Monsters)
