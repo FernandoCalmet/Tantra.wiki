@@ -1,12 +1,12 @@
 # TANTRA ONLINE
   
 ## Content
-* Classes
-* Items
-* Monsters
-* Areas
-* Quests
-* NPCs
+* [Classes](https://github.com/khanakat/TantraOnline/wiki/Classes)
+* [Items](https://github.com/khanakat/TantraOnline/wiki/Items)
+* [Monsters](https://github.com/khanakat/TantraOnline/wiki/Monsters)
+* [Areas](https://github.com/khanakat/TantraOnline/wiki/Areas)
+* [Quests](https://github.com/khanakat/TantraOnline/wiki/Quests)
+* [NPCs](https://github.com/khanakat/TantraOnline/wiki/NPCs)
 
 ## About game
 Among the numerous online RPGs in which Western fantasy was mainstream, TANTRA; is a neo-oriental online
