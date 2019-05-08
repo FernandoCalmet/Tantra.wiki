@@ -15,8 +15,8 @@ allocate the chakra points according to their preference and need.
   
 ## Basic Terms
 1. HP - Health Points  
-2. TP (Tapas) - Mana Points  
-3. PR (Pranas) - Experience Points  
+2. TP (Mana) - Tapas Points  
+3. PR (Experience) - Pranas Points  
 4. Rupiah - Game Currency  
 5. Ashram - Guild  
 6. PK - Player Kill  
