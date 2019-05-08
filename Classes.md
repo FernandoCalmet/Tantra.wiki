@@ -1,6 +1,6 @@
 # The Eight Tribes: Paths Destined to Cross
     
-## NAGA (OUTLANDER)
+## NAGA (OUTLANDER)  
 The strapping and gregarious Naga dwell on the pristine islands surrounded by the majestic waters of the Aegean Sea. Their habitation is located at the western part of Rameswaram, considered the sacred ground of the south.  
   
 The Nagas are fishermen by profession. They hop from island to island in search of new discoveries. Wielding their mighty broadswords, they are universally hailed as the strongest among all the tribes. One swing from their sword and a small boat is sliced into two.  
