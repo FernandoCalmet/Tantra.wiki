@@ -1,1 +1,1 @@
-Copyright 2010-2019 TANTRA ONLINE | Powered by Khanakat
+Copyright 2002-2019 TANTRA ONLINE Neo Oriental Fantasy 3D MMORPG | Powered by Khanakat
