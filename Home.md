@@ -12,6 +12,9 @@
 **Platforms**: PC  
   
 ### Recommended System Requirements:  
+In order to play TANTRA, you need a computer with the following specifications and an Internet environment. 
+Before you start the game, first check the specifications of your PC.  
+  
 **OS**: Windows XP and up  
 **CPU**: Pentium 4 @1.4 GHz  
 **RAM**: 512MB or more  
