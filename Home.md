@@ -20,7 +20,7 @@
   
 ## Content
 ### Begginer guide
-* [Intro](https://github.com/khanakat/TantraOnline/wiki/Intro-the-realms-of-Tantra)
+* [Intro the realms](https://github.com/khanakat/TantraOnline/wiki/Intro-the-realms-of-Tantra)
 * [About game](https://github.com/khanakat/TantraOnline/wiki/About-game)
 * [The Story](https://github.com/khanakat/TantraOnline/wiki/The-Story)
 * Environment Requeriments
