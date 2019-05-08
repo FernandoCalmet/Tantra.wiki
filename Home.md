@@ -16,8 +16,6 @@
 **HDD**: 2GB  
   
 **Overview**: Tantra Online is a simple, fast paced 3D MMORPG set in an oriental fantasy world. Set in an oriental environment with 8 playable tribes and a PvP focused gameplay. With a high experience rate and simple combat, Tantra is easy to jump into.  
-  
-**Description**: Tantra Online is a simple, fast paced 3D MMORPG set in an oriental fantasy world. Set in an oriental environment with 8 playable tribes and a PvP focused gameplay. With a high experience rate and simple combat, Tantra is easy to jump into.  
 
 ## Intro the realms of Tantra
 The journey begins here and the way is fraught with dangers and tribulations. Infinite
