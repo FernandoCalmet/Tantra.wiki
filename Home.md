@@ -3,7 +3,7 @@
   
 ## Game Details
 **Status**: Released  
-**Release Date**: Oct 30, 2010  
+**Release Date**: Oct 2, 2002  
 **Business Model**: Free to Play  
 **Developer**: JoyImpact  
 **Publisher**: HanbitSoft  
