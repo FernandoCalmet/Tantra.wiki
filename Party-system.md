@@ -1,4 +1,3 @@
-# Party System
 * No limitations on party forming. But a party with a level difference of 10 levels or more cannot get bonus experience points.
 * When one party exceeds the maximum point of the experience point, the points will be given to other parties.
 * When one party goes out of certain distance from the other party, experience points cannot be given.
