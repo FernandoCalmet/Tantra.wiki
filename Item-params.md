@@ -1,8 +1,8 @@
 ID | DESCRIPTION | NOTES
 -- | -- | --
 2 | NoDropNoEmail | In case of non-dropping and non-tradable, add 2 and 4 and the 6 should be used.
-4			NoTradeNoEmail										En caso de no dropeable y no comerciable se suman 2 y 4 y deberia usarse el 6										
-8			NoReparable																				
+4 | NoTradeNoEmail | In case of non-dropping and non-tradable, add 2 and 4 and the 6 should be used.										
+8 | NoReparable | ...
 16			NoNpcNoEmail																				
 32			NoSendNoEmail																				
 64			NoShopNoEmail																				
