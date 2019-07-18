@@ -3,12 +3,12 @@ ID | DESCRIPTION | NOTES
 2 | NoDropNoEmail | In case of non-dropping and non-tradable, add 2 and 4 and the 6 should be used.
 4 | NoTradeNoEmail | In case of non-dropping and non-tradable, add 2 and 4 and the 6 should be used.										
 8 | NoReparable | ...
-16			NoNpcNoEmail																				
-32			NoSendNoEmail																				
-64			NoShopNoEmail																				
-512			NoDonable										En Kruma y Mandara										
-1024			NoRefinable																				
-1032			WeaponUnique										No reparable No refinable (armas) (1024 + 8 = 1032)										
+16 | NoNpcNoEmail | ...
+32 | NoSendNoEmail | ...
+64 | NoShopNoEmail | ...
+512 | NoDonable	| En Kruma y Mandara										
+1024 | NoRefinable | ...
+1032 | WeaponUnique | No reparable No refinable (armas) (1024 + 8 = 1032)										
 1060			Invisible																				
 1065			WizardEyes																				
 2000			Hold																				
