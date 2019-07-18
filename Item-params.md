@@ -9,18 +9,18 @@ ID | DESCRIPTION | NOTES
 512 | NoDonable	| En Kruma y Mandara										
 1024 | NoRefinable | ...
 1032 | WeaponUnique | No reparable No refinable (armas) (1024 + 8 = 1032)										
-1060			Invisible																				
-1065			WizardEyes																				
-2000			Hold																				
-2005			Hold 2																				
-2006			Hold N Slow Move																				
-2010			Stun																				
-2020			Sleep																				
-2040			Blind																				
-2048			NoStorageNoEmail																				
-2082			NoDropNoTradeNoShopNoStorageNoEmail										2 + 4 + 16 + 32 + 2048 = 2102										
-2102			ItemOnlySell										se puede vender, no se puede comerciar, pero se puede guardar en el baul										
-2166			NoDropNoTradeNoShopNoAshramStorageNoEmail										2 + 4 + 16 + 32 + 64 + 2048 = 2166										
+1060 | Invisible																				
+1065 | WizardEyes																				
+2000 | Hold																				
+2005 | Hold 2																				
+2006 | Hold N Slow Move																				
+2010 | Stun																				
+2020 | Sleep																				
+2040 | Blind																				
+2048 | NoStorageNoEmail																				
+2082 | NoDropNoTradeNoShopNoStorageNoEmail | 2 + 4 + 16 + 32 + 2048 = 2102										
+2102 | ItemOnlySell | Se puede vender, no se puede comerciar, pero se puede guardar en el baul
+2166 | NoDropNoTradeNoShopNoAshramStorageNoEmail | 2 + 4 + 16 + 32 + 64 + 2048 = 2166
 2210			Concentration																				
 2220			Disruption																				
 2230			Invulnerable																				
@@ -36,7 +36,7 @@ ID | DESCRIPTION | NOTES
 2540			TP2Zero																				
 2550			CantRecoverTP																				
 2560			ProtectFromAttackOnlyOnce																				
-2678			ItemMoveBlocked										No baul clan,No donable,No Baul personal,No email,No tienda,No comercio,No dropeable ( 2048+512+64+32+16+4+2 = 2678)										
+2678 | ItemMoveBlocked | No baul clan,No donable,No Baul personal,No email,No tienda,No comercio,No dropeable ( 2048+512+64+32+16+4+2 = 2678)
 2900			ExpandBag30																				
 2910			GMPotion																				
 2915			ProtectFromMonster																				
@@ -89,9 +89,9 @@ ID | DESCRIPTION | NOTES
 3100			TPBurn																				
 3110			Resurrect																				
 3120			ReflectDamage																				
-3126			UniqueSet										No reparable / No refinable (Sets)										
+3126 | UniqueSet | No reparable / No refinable (Sets)										
 3130			AbsorbDamage																				
-3134			NoDropNoTradeNoShopNoAshramStorageNoEmailNoRefinableNoReparable																				
+3134 | .. | NoDropNoTradeNoShopNoAshramStorageNoEmailNoRefinableNoReparable																				
 3135			AbsorbElementalDamage																				
 3136			FireResist																				
 3137			ColdResist																				
