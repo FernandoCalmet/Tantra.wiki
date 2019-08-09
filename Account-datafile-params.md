@@ -18,7 +18,7 @@ ACCOUNT ID | PC1 ID | PC2 ID | PC3 ID | ATTRIBUTE
 ... | 132 | 1820 | 3508	| Inventory Rupiah
 ... | 136 | 1824 | 3512	| Master Points
 ... | 140 | 1828 | 3516	| Guild ID
-... | 144 | 1832 | 3520	| Trimurti
+... | 144 | 1832 | 3520	| Trimurity
 ... | 145 | 1833 | 3521	| Level
 ... | 146 | 1834 | 3522	| Head Style param1
 ... | 147 | 1835 | 3523	| Head Style param2
