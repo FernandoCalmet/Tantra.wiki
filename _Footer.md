@@ -1,1 +1,1 @@
-Copyright 2002-2019 TANTRA ONLINE | Powered by Khanakat
+Copyright 2002-2020 TANTRA ONLINE | Powered by Khanakat
