@@ -9,7 +9,7 @@ by referring these files
 ### How to set it:
 - 1. Create a table of each world by referring GameInfo_Table_Script.sql and GameInfo00_Table_Schema.jpg
 > TantraBackupXX and GameInfoXX must be existed in same DataBase.
-example) GameInfo00 -> world0, GameInfo01 -> wrold1, 
+example) GameInfo00 -> world0, GameInfo01 -> world1, 
 GameInfo02 -> world2  
 
 - 2. Make Sql job scheduler run and enable to put the data in GameInfoXX table every 3 A.M.by referring GameInfo_Job_Schedule.txt.
