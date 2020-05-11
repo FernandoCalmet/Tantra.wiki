@@ -1,7 +1,7 @@
 # TANTRA ACCOUNT DATA
 > Rule for TCD2 & TCD3 = ((tcd_slot - 1) * 1688) + $offset_number
   
-ACCOUNT ID | TCD1 | TCD2 | TCD3 | ATTRIBUTE
+TAD | TCD1 | TCD2 | TCD3 | ATTRIBUTE
 -- | -- | -- | -- | --
 0 | ... | ... | ... | TAD Name
 1 | ... | ... | ... | ?
