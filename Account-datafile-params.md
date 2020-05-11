@@ -55,6 +55,9 @@ TAD | TCD1 | TCD2 | TCD3 | ATTRIBUTE
 ... | 1328 | 3016 | 4704 | Equipment Head decoration ID
 ... | 1330 | 3018 | 4706 | Equipment Face Decoration ID
 ... | 1332 | 3020 | 4708 | Equipment Mount ID
+... | 1373 | 3061| 4749 | ?
+... | 1374 | 3062| 4750 | ?
+... | 1375 | 3063| 4751 | ?
 ... | 1376 | 3064 | 4752 | Pranas points
 ... | 1520 | 3208 | 4896 | Equipment Item ID
 ... | 1526 | 3214 | 4902 | Equipment item tri option param1
