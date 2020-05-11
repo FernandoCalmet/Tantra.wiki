@@ -18,6 +18,8 @@ ACCOUNT ID | PC1 ID | PC2 ID | PC3 ID | ATTRIBUTE
 ... | 112 | 1800 | 3488 | Chakra heart
 ... | 114 | 1802 | 3490 | Chakra mental
 ... | 116 | 1804 | 3492	| Tribe
+... | 124 | .. | .. | HP
+... | 128 | .. | .. | TP
 ... | 132 | 1820 | 3508	| Inventory Rupiah
 ... | 136 | 1824 | 3512	| Master Points
 ... | 140 | 1828 | 3516	| Guild ID
