@@ -18,8 +18,8 @@ ACCOUNT ID | PC1 ID | PC2 ID | PC3 ID | ATTRIBUTE
 ... | 112 | 1800 | 3488 | Chakra heart
 ... | 114 | 1802 | 3490 | Chakra mental
 ... | 116 | 1804 | 3492	| Tribe
-... | 124 | 1812 | 3500 | HP
-... | 128 | 1816 | 3504 | TP
+... | 124 | 1812 | 3500 | Health Points
+... | 128 | 1816 | 3504 | Tapas Points
 ... | 132 | 1820 | 3508	| Inventory Rupiah
 ... | 136 | 1824 | 3512	| Master Points
 ... | 140 | 1828 | 3516	| Guild ID
@@ -32,6 +32,7 @@ ACCOUNT ID | PC1 ID | PC2 ID | PC3 ID | ATTRIBUTE
 ... | 153 | 1841 | 3529	| GM Informations
 ... | 154 | 1842 | 3530	| 2nd job profession param1
 ... | 155 | 1843 | 3531	| 2nd job profession param2
+... | 156 | 1844 | 3532 | Karma Points
 ... | 160 | 1848 | 3536	| Zone current position X
 ... | 162 | 1850 | 3538	| Zone current position Y
 ... | 164 | 1852 | 3540	| Zone regen position X
