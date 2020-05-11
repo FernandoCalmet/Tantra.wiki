@@ -59,6 +59,7 @@ TAD | TCD1 | TCD2 | TCD3 | ATTRIBUTE
 ... | 1374 | 3062| 4750 | ?
 ... | 1375 | 3063| 4751 | ?
 ... | 1376 | 3064 | 4752 | Pranas points
+... | 1377 | 3065| 4753 | ?
 ... | 1520 | 3208 | 4896 | Equipment Item ID
 ... | 1526 | 3214 | 4902 | Equipment item tri option param1
 ... | 1527 | 3215 | 4903 | Equipment item tri option param2
