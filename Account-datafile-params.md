@@ -79,4 +79,5 @@ TAD | TCD1 | TCD2 | TCD3 | ATTRIBUTE
 5200 | ... | ... | ... | Cargo Item ID (slot4)
 5216 | ... | ... | ... | Cargo Item ID (slot5)
 7072 | ... | ... | ... | Cargo rupiah
+7073 | ... | ... | ... | ?
 7124 | ... | ... | ... | Tantra Account Data path
