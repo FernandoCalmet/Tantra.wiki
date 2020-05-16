@@ -1,5 +1,3 @@
-# Server Process Game Service(Up & Down)
-
 ## Procedure: Open Game Servers
 1.	Start Item server Daemon
 2.	Start DBSrv.exe
