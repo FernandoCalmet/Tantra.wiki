@@ -9,13 +9,13 @@ COMMAND | DESCRIPTION
 /emerge																							
 /trade																							
 /t																							
-/IDHAN <mensaje>													Envia mensaje GM a todos										
-/CHATLOG													Guarda un log de las conversaciones en la carpeta raíz del juego: el archivo se llama chat_log.txt - no guarda nada.										
+/IDHAN <mensaje> | Envia mensaje GM a todos										
+/CHATLOG | Guarda un log de las conversaciones en la carpeta raíz del juego: el archivo se llama chat_log.txt - no guarda nada.										
 /mv <x> <y>																							
 /moveother <monsterID> <x> <y>																							
-/movepc <characterName> <x> <y>													Mueve un personaje a una posicion especifica										
-/mvzone <portalID>													Mueve un personaje a un portalID										
-/mvzone2 <zoneID>													Mueve a un personaje a un zoneID										
+/movepc <characterName> <x> <y> | Mueve un personaje a una posicion especifica										
+/mvzone <portalID> | Mueve un personaje a un portalID										
+/mvzone2 <zoneID> | Mueve a un personaje a un zoneID										
 /wheremob <monsterID>																							
 /connect <characterName>																							
 /account <characterID>																							
